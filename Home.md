@@ -52,7 +52,7 @@ The 1st half of the code is very similar to the last lab. Writing down the const
 <img width="393" alt="Screen Shot 2019-03-06 at 8 21 18 PM" src="https://user-images.githubusercontent.com/46762563/54484776-95339700-483a-11e9-9a19-7ef7344ba34b.png">
 
 
-The 2nd half of code is all the else if statements. Telling the robot to go slightly left or right depending on what the light sensors picked up.  The last statement is when the robot is at the end of the track and needs to turn around. This is done by changing one of the wheel codes to spin the other way which will cause it to spin around. Then the process completely restarts back from the beginning for the robot to go back around the track. 
+The 2nd half of code is all the else if statements. Telling the robot to go slightly left or right depending on what the light sensors picked up.  The last statement is when the robot is at the end of the track and needs to turn around. This is done by changing one of the wheel codes to spin the other way which will cause it to spin around. Then the process completely restarts back from the beginning code for the robot to go back around the track. 
 
 
 <img width="401" alt="Screen Shot 2019-03-06 at 8 21 28 PM" src="https://user-images.githubusercontent.com/46762563/54484777-9a90e180-483a-11e9-9493-7e300e89edb7.png">

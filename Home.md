@@ -47,7 +47,7 @@ No data collected, functionality. Arduino codes approved by Robby in person. Our
 
 **Lab Questions**
 
-https://user-images.githubusercontent.com/46762563/54484646-c7dc9000-4838-11e9-9bf4-359552a163dc.png
+
 
 
 

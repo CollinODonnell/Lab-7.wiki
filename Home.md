@@ -49,7 +49,7 @@ No data collected, functionality. Arduino codes approved by Robby in person. Our
 
 <img width="393" alt="Screen Shot 2019-03-06 at 8 21 18 PM" src="https://user-images.githubusercontent.com/46762563/54484776-95339700-483a-11e9-9a19-7ef7344ba34b.png">
 
-
+2nd half of code
 <img width="401" alt="Screen Shot 2019-03-06 at 8 21 28 PM" src="https://user-images.githubusercontent.com/46762563/54484777-9a90e180-483a-11e9-9493-7e300e89edb7.png">
 
 

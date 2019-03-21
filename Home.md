@@ -29,15 +29,12 @@ Same as Materials
 
 **Test Procedures** 
 
-Step 1.)Use the multimeter to measure the output of the light sensors while being subjected to ambient light
-Step 2.) Repeat measuring the output of the light sensors when subjected to flashlight as well as being covered
-Step 3.) Repeat measuring the light sensor output using a multimeter while the robot is over top of the electrical black tape on the ground as well as the white tiles. Record the values
-Step 4.) Create a program that reads the two previously mentioned sensor valued and displays them in separate columns on a serial monitor
-Step 5.) Assign the code to read the value as an “X” when over the tape and an “O” when over the tile
-Step 6.) Use Arduino codes to program the robot to move forward at three different speeds
-Step 7.)Use Arduino codes to program the robot to go forward 10 feet, document the time taken
-Step 8.) Use Arduino code to program the robot to travel 10 feet forward then 10 feet back
-Step 9.) Finally, use Arduino codes to program the robot to drive straight for 5 feet and then stop when it senses the black electrical tape
+Step 1.)Take new voltage output values from the lights sensors to be sure our data was accurate
+
+Step 2.) Begin writing code in Arduino that would cause the robot to turn left when the left sensor saw black and vice versa
+Step 3.) Trial and error method of problem solving to fix pieces of our code
+
+Step 4.) Made adjustments to sensor value data within the code to allow the robot to run more smoothly
 
 
 **Test Results**
@@ -60,5 +57,6 @@ The 2nd half of code is all the else if statements. Telling the robot to go slig
 
 
 **Discussion**
-During this lab, our group got the chance to experiment with our robot. This is the first time we have actually gotten to write a significant amount of code in arduino and we used trial and error until we could problem solve and get our code to run properly, such as changing the delay or velocities. We continuously ran tests on the robot, determining the range of values that would print when the sensors were over the tile versus over the black tape. The cutoff between the two was generally around 4.20 V. We also discovered that the minimum output that caused the robot to move forward was around 60. Throughout the lab, our group had fun refreshing our programming skills and brainstorming to determine the most efficient way to code our robot to perform the tasks we were assigned. 
+During this lab, our group got the chance to experiment with our robot more in depth and see more accurately how it can pair with coding in Arduino. We continuously ran tests on the robot, determining the range of values that would print when the sensors were over the tile versus over the black tape. The cutoff between the two was generally around 4.20 V. We also discovered that the minimum output that caused the robot to move forward was around 60. Throughout the lab, our group had fun refreshing our programming skills and brainstorming to determine the most efficient way to code our robot to perform the tasks we were assigned. This lab was a it more challenging than the prior, because due to lack of quality materials and a subpar build of our robot, even though our code was checked and approved, it was miss or hit with the robot itself. During some trials, it would work great and carry out the code adequately, however, during some trials, the light sensors would misread, or the wheels would get stuck, or the batteries would start to die. These small malfunctions made the lab very frustrating when trying to successfully follow the black tape U. In the end, however, we did manage to have a few good runs. 
+
 
